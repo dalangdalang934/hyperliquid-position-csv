@@ -1,0 +1,32 @@
+{
+  "name": "hyperliquid-position-csv",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & ESM library to reconstruct flat-to-flat Hyperliquid perpetual position cycles from raw userFills and export clean CSVs.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "hl-position-csv": "./bin/cli.mjs"
+  },
+  "keywords": [
+    "hyperliquid",
+    "perpetual-futures",
+    "whale-tracker",
+    "trade-history",
+    "csv-exporter",
+    "crypto-analytics",
+    "hip-3"
+  ],
+  "homepage": "https://holdwins.com/en/hyperliquid-tracker/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dalangdalang934/hyperliquid-position-csv.git"
+  },
+  "author": "HoldWins (https://holdwins.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

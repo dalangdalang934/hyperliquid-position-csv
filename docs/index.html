@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hyperliquid-position-csv — Reconstruct Hyperliquid Position Cycles &amp; Export CSV</title>
+  <meta name="description" content="Open-source zero-dependency JavaScript CLI and ESM library to group raw Hyperliquid userFills into flat-to-flat perpetual position cycles with exact BigInt math and export RFC-4180 CSV.">
+  <style>
+    :root { --bg: #faf7f1; --sheet: #fff; --ink: #002147; --text: #28323f; --muted: #626a77; --line: #e5ded0; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 48rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+    h1, h2 { color: var(--ink); line-height: 1.3; }
+    h1 { margin: 0 0 .75rem; font-size: 2rem; }
+    h2 { margin: 2.25rem 0 .75rem; font-size: 1.35rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+    pre { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.25rem; overflow-x: auto; font-size: .9rem; line-height: 1.55; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    a { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+    ul { padding-left: 1.25rem; }
+    li + li { margin-top: .4rem; }
+    .meta { color: var(--muted); margin: 0 0 1.5rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1rem 1.25rem; background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>hyperliquid-position-csv</h1>
+    <p class="meta">Zero-dependency JavaScript (ESM + CLI) library to reconstruct flat-to-flat perpetual position cycles from Hyperliquid public <code>userFills</code> and export clean CSVs.</p>
+
+    <div class="links">
+      <a href="https://github.com/dalangdalang934/hyperliquid-position-csv">GitHub Repository</a>
+      <a href="https://holdwins.com/en/hyperliquid-tracker/">Live Hyperliquid Whale Tracker (EN)</a>
+      <a href="https://holdwins.com/hyperliquid-tracker/">Hyperliquid 巨鲸追踪器（中文）</a>
+      <a href="https://holdwins.com/en/guides/hyperliquid-wallet-trade-history/">Methodology Guide</a>
+    </div>
+
+    <h2>Why Position Cycle Reconstruction Matters</h2>
+    <p>Hyperliquid’s public Info endpoint returns up to 2,000 individual execution fills per wallet. Grouping partial maker/taker fills into flat-to-flat cycles (<code>0 &rarr; position &rarr; 0</code>) using 18-decimal <code>BigInt</code> arithmetic produces accurate volume-weighted entry/exit prices, realized PnL, fee totals, and explicit flags when a position opened before the loaded history window.</p>
+
+    <h2>CLI &amp; ESM Quick Start</h2>
+    <pre><code># Export any public 0x wallet's perpetual position cycles to CSV
+node ./bin/cli.mjs 0x... --out positions.csv</code></pre>
+
+    <h2>Related Live Tools &amp; Technical Guides</h2>
+    <ul>
+      <li><a href="https://holdwins.com/en/hyperliquid-tracker/">Hyperliquid Whale Radar: Leaderboard, Candlestick B/S Markers &amp; CSV Export</a> · <a href="https://holdwins.com/hyperliquid-tracker/">中文版</a></li>
+      <li><a href="https://holdwins.com/en/guides/hyperliquid-whale-positions/">Wallet &amp; Whale Position Lookup Guide</a></li>
+      <li><a href="https://holdwins.com/en/guides/hyperliquid-wallet-trade-history/">Position Cycles, Fills &amp; CSV Precision</a></li>
+      <li><a href="https://holdwins.com/en/guides/hyperliquid-liquidation-price/">Hyperliquid Liquidation Price &amp; Mark Distance</a></li>
+      <li><a href="https://holdwins.com/en/guides/rwa-tokenized-stocks-contracts/">HIP-3 Builder Stock Perpetuals vs Tokenized Stocks</a> · <a href="https://holdwins.com/stock-lookup/">Symbol Lookup</a></li>
+      <li><a href="https://holdwins.com/en/market-intel/">Perpetual Futures Market Monitor</a> · <a href="https://holdwins.com/en/futures-calculator/">Futures Liquidation Calculator</a></li>
+    </ul>
+
+    <p class="meta">MIT License · Maintained by <a href="https://holdwins.com/">HoldWins</a> (<a href="https://holdwins.com/en/">English</a>)</p>
+  </main>
+</body>
+</html>
