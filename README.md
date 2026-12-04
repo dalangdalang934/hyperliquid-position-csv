@@ -1,10 +1,26 @@
 # hyperliquid-position-csv
 
-Zero-dependency JavaScript (ESM + CLI) utility to reconstruct **flat-to-flat perpetual position cycles** (`0 → position → 0`) from Hyperliquid's public `userFills` endpoint using exact `BigInt` fixed-point arithmetic, and export clean RFC-4180 CSV summaries.
+Zero-dependency **Python (`decimal.Decimal`)** & **JavaScript (ESM)** library + CLI to reconstruct **flat-to-flat perpetual position cycles** (`0 → position → 0`) from Hyperliquid's public `userFills` endpoint and export clean RFC-4180 CSV summaries.
 
 - **Live Web Tracker (English)**: [Hyperliquid Whale Position & Trade History Tracker](https://holdwins.com/en/hyperliquid-tracker/)
 - **在线巨鲸持仓与交易历史追踪器（中文）**: [Hyperliquid 钱包追踪器](https://holdwins.com/hyperliquid-tracker/)
 - **Methodology & CSV Guide**: [Hyperliquid Wallet Trade History & Position Cycles](https://holdwins.com/en/guides/hyperliquid-wallet-trade-history/)
+
+---
+
+## Python Installation & Quick Start
+
+```bash
+pip install hyperliquid-position-csv
+hl-position-csv --address 0x... > positions.csv
+```
+
+```python
+from hyperliquid_position_csv import group_position_cycles, cycles_to_csv
+
+cycles = group_position_cycles(raw_fills)
+print(cycles_to_csv(cycles))
+```
 
 ---
 
