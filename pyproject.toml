@@ -1,6 +1,6 @@
 [project]
 name = "hyperliquid-position-csv"
-version = "1.0.0"
+version = "1.1.0"
 description = "Zero-dependency exact Decimal reconstructor for Hyperliquid userFills perpetual position cycles (VWAP entry/exit, peak size, PnL, fees) with RFC-4180 CSV export."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -32,6 +32,7 @@ classifiers = [
 hl-position-csv = "hyperliquid_position_csv.cli:main"
 
 [project.urls]
+"Go Reference (pkg.go.dev)" = "https://pkg.go.dev/github.com/dalangdalang934/hyperliquid-position-csv"
 Homepage = "https://holdwins.com/en/hyperliquid-tracker/"
 "Live Whale Radar (EN)" = "https://holdwins.com/en/hyperliquid-tracker/"
 "Hyperliquid 巨鲸雷达 (中文)" = "https://holdwins.com/hyperliquid-tracker/"

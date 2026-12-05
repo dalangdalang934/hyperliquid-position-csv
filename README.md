@@ -88,3 +88,21 @@ console.log(cyclesToCsv(cycles));
 ## License
 
 MIT © [HoldWins](https://holdwins.com)
+
+---
+
+## Go Module Installation (`pkg.go.dev`)
+
+```bash
+go get github.com/dalangdalang934/hyperliquid-position-csv@latest
+```
+
+```go
+import "hlcycles" // github.com/dalangdalang934/hyperliquid-position-csv
+
+cycles, _ := hlcycles.GroupPositionCycles(fills)
+csvOut, _ := hlcycles.FormatCyclesCSV(cycles)
+```
+
+- **Go Module (`pkg.go.dev`)**: [https://pkg.go.dev/github.com/dalangdalang934/hyperliquid-position-csv](https://pkg.go.dev/github.com/dalangdalang934/hyperliquid-position-csv)
+- **Position Cycle Methodology**: [Hyperliquid Wallet Trade History Guide (EN)](https://holdwins.com/en/guides/hyperliquid-wallet-trade-history/) · [中文版持仓周期说明](https://holdwins.com/guides/hyperliquid-wallet-trade-history/)

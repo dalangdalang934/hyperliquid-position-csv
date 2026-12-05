@@ -1,6 +1,6 @@
 {
   "name": "hyperliquid-position-csv",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency CLI & ESM library to reconstruct flat-to-flat Hyperliquid perpetual position cycles from raw userFills and export clean CSVs.",
   "type": "module",
   "main": "./src/index.mjs",
