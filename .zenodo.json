@@ -1,0 +1,37 @@
+{
+  "title": "hyperliquid-position-csv v1.1.1: Exact 18-Decimal Perpetual Position Cycle Reconstruction & RFC-4180 CSV Exporter",
+  "upload_type": "software",
+  "description": "<p>Zero-dependency Python, Go, and JavaScript toolkit that reconstructs flat-to-flat perpetual position lifecycles, weighted entry/exit prices, realized PnL, and fee totals from raw Hyperliquid public <code>userFills</code> using exact fixed-point integer arithmetic.</p><p><strong>Live Public On-Chain Whale Analytics:</strong></p><ul><li><a href=\"https://holdwins.com/en/hyperliquid-tracker/\">Hyperliquid Whale Radar &amp; Position Cycle Explorer (EN)</a> · <a href=\"https://holdwins.com/hyperliquid-tracker/\">巨鲸持仓雷达</a></li><li><a href=\"https://holdwins.com/ja/hyperliquid-tracker/\">Hyperliquid 大口レーダー (JA)</a> · <a href=\"https://holdwins.com/es/hyperliquid-tracker/\">Radar de Ballenas (ES)</a> · <a href=\"https://holdwins.com/pt/hyperliquid-tracker/\">Radar de Baleias (PT)</a> · <a href=\"https://holdwins.com/tr/hyperliquid-tracker/\">Balina Radarı (TR)</a></li><li><a href=\"https://holdwins.com/en/market-intel/\">Live Perpetual Open Interest &amp; Funding Rate Anomaly Monitor</a></li></ul>",
+  "creators": [
+    {
+      "name": "HoldWins Quant Engineering"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Hyperliquid",
+    "decentralized derivatives",
+    "perpetual futures",
+    "on-chain analytics",
+    "whale tracking",
+    "CSV export"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://holdwins.com/en/hyperliquid-tracker/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/en/market-intel/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://www.npmjs.com/package/hyperliquid-position-csv",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://pypi.org/project/hyperliquid-position-csv/",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
